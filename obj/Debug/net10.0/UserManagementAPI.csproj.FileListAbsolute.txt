@@ -1,0 +1,8 @@
+F:\test_project\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.csproj.AssemblyReference.cache
+F:\test_project\UserManagementAPI\obj\Debug\net10.0\rpswa.dswa.cache.json
+F:\test_project\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.GeneratedMSBuildEditorConfig.editorconfig
+F:\test_project\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.AssemblyInfoInputs.cache
+F:\test_project\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.AssemblyInfo.cs
+F:\test_project\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.csproj.CoreCompileInputs.cache
+F:\test_project\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.MvcApplicationPartsAssemblyInfo.cs
+F:\test_project\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.MvcApplicationPartsAssemblyInfo.cache
